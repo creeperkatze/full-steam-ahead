@@ -1374,7 +1374,7 @@ dependencies = [
 
 [[package]]
 name = "full-steam-ahead"
-version = "1.6.3"
+version = "1.6.4"
 dependencies = [
  "anstream",
  "anstyle",

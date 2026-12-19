@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.6.4] - 2026-12-19
+
 ### Fixed
 
 - GOG games imported from Heroic now launch correctly (thanks @smalduck).
@@ -313,7 +315,8 @@
 
 - Fixed no steam profile found error message on linux.
 
-[Unreleased]: https://github.com/creeperkatze/full-steam-ahead/compare/v1.6.3...HEAD
+[Unreleased]: https://github.com/creeperkatze/full-steam-ahead/compare/v1.6.4...HEAD
+[1.6.4]: https://github.com/creeperkatze/full-steam-ahead/compare/v1.6.3...v1.6.4
 [1.6.3]: https://github.com/creeperkatze/full-steam-ahead/compare/v1.6.2...v1.6.3
 [1.6.2]: https://github.com/creeperkatze/full-steam-ahead/compare/v1.6.1...v1.6.2
 [1.6.1]: https://github.com/creeperkatze/full-steam-ahead/compare/v1.6.0...v1.6.1
