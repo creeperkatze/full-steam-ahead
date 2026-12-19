@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- GOG games imported from Heroic now launch correctly (thanks @smalduck).
+
 ## [1.6.3] - 2026-11-18
 
 ### Security
