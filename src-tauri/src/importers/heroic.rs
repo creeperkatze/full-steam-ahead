@@ -457,7 +457,7 @@ fn scan_gog_games(
         candidates.push(heroic_launch_candidate(
             user,
             name,
-            None,
+            Some("gog"),
             &entry.app_name,
             install_mode,
         ));
