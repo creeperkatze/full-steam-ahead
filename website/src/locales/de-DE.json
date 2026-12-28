@@ -1,0 +1,62 @@
+{
+	"meta": {
+		"summary": "Eine Desktop-App, mit der man Spiele aus anderen Launchern in Steam importieren kann.",
+		"feature": {
+			"steamUser": {
+				"title": "Wähle deinen Steam-Benutzer aus",
+				"description": "Scanne deine installierten Launcher und wähle gleich beim Öffnen der App aus, in welches Steam-Benutzerkonto du die Daten importieren möchtest."
+			},
+			"games": {
+				"title": "Wähle aus, welche Spiele du importieren möchtest",
+				"description": "Jedes erkannte Spiel von Epic, GOG, itch.io und mehr ist mit einem Schalter aufgelistet oder fügt jedes ausführbare Programm manuell als benutzerdefiniertes Nicht-Steam-Spiel hinzu."
+			},
+			"artwork": {
+				"title": "Passende Rasterbilder, Helden und Logos prüfen",
+				"description": "Full Steam Ahead holt passende Rasterbilder, Heldenkunst, Logos und Symbole für jedes Spiel, das es importiert."
+			},
+			"steamGridDb": {
+				"title": "Entdecke benutzerdefinierte Grafiken auf SteamGridDB",
+				"description": "Durchstöbere die gesamte Bibliothek von SteamGridDB nach jedem Spiel und tausche die Grafiken gegen die aus, die du wirklich haben willst."
+			},
+			"review": {
+				"title": "Überprüfe, bevor du etwas anwendest",
+				"description": "Schau dir alle Steam-Einträge und Launcher-Links an, die hinzugefügt oder aktualisiert werden sollen, bevor du irgendetwas anwendest."
+			},
+			"done": {
+				"title": "Alles erledigt, mit automatischem Backup",
+				"description": "Die Änderungen werden übernommen und es wird automatisch eine Sicherungskopie deiner Steam-Konfiguration erstellt, sodass du jederzeit zum vorherigen Zustand zurückkehren kannst."
+			},
+			"customization": {
+				"title": "Mach es zu deinem",
+				"description": "Wähle deine Sprache aus und wechsle direkt in den Einstellungen zwischen hellem, dunklem oder den Systemfarben."
+			},
+			"steamSettings": {
+				"title": "Entscheiden Sie, wie mit Steam umgegangen wird",
+				"description": "Entscheide, ob Steam automatisch geschlossen und neu gestartet wird, gruppieren Sie den Import in die Sammlung pro Launcher, und überschreiben Sie den Installationsort, wenn er nicht automatisch erkannt wird."
+			},
+			"sources": {
+				"title": "Quellen konfigurieren",
+				"description": "Aktiviere oder deaktiviere jeden Launcher und überschreibe seinen automatisch erkannten Installationspfad, wenn Full Steam Ahead ihn nicht alleine finden kann."
+			},
+			"artworkSource": {
+				"title": "Wähle aus, woher dein Kunstwerk stammt",
+				"description": "Wähle aus, von welcher Quelle die Grafiken automatisch abgerufen werden sollen – Steam oder SteamGridDB –, aktiviere dann die SteamGridDB-Suche und füge deinen eigenen API-Schlüssel hinzu."
+			},
+			"backups": {
+				"title": "Jedes Backup, eine Wiederherstellung entfernt",
+				"description": "Durchsuche alle automatischen Backups, die Full Steam Ahead erstellt hat, stelle eines davon wieder her oder lösche die, die du nicht mehr brauchst."
+			}
+		}
+	},
+	"nav": {
+		"translate": "Übersetzen"
+	},
+	"stats": {
+		"downloads": "{platform} Downloads",
+		"flathubInstalls": "Flathub Installationen"
+	},
+	"featured": {
+		"title": "Vorgestellt",
+		"description": "Artikel und Beiträge zum Thema {name}."
+	}
+}
